@@ -82,8 +82,6 @@
       settings.fix = true;
     };
 
-    flake-checker.enable = true;
-
     pyright.enable = true;
 
     treefmt = {

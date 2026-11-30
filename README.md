@@ -36,7 +36,7 @@ Tested with `telnet`, `nc` and [TinTin++](https://tintin.mudhalla.net/). Text is
 
 ## Development
 
-`devenv test` runs treefmt (ruff, alejandra, deadnix, statix, keep-sorted), pyright, actionlint, eclint, flake-checker, a merge conflict check and pytest.
+`devenv test` runs treefmt (ruff, alejandra, deadnix, statix, keep-sorted), pyright, actionlint, eclint, a merge conflict check and pytest.
 
 - `src/mud/data/world.toml`: rooms, items and the goal
 - `src/mud/world.py`: loads `world.toml` into dataclasses
