@@ -44,7 +44,7 @@
     };
     # keep-sorted end
 
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
   outputs = inputs @ {
