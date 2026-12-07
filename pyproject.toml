@@ -17,7 +17,7 @@ dependencies = [
     # keep-sorted start
     "adaptix>=3.0.0b12",
     "telnetlib3>=5.0.3",
-    "wcwidth>=0.9.5",
+    "wcwidth>=0.9.6",
     # keep-sorted end
 ]
 
