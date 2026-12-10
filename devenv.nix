@@ -113,9 +113,6 @@
     };
   };
 
-  # ensure generated files (like `.devcontainer/devcontainer.json`) exist before `treefmt` runs to prevent race conditions
-  tasks."devenv:treefmt:run".after = ["devenv:files"];
-
   # give pyright the venv: `devenv:python:uv` exports it only to the tasks that run after it
   tasks."devenv:git-hooks:run".after = ["devenv:python:uv"];
 }
