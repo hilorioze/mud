@@ -2,6 +2,11 @@
 
 A multiplayer text game played over telnet. The lighthouse on Gull Rock has gone dark before a storm, and the players on the island have to light it again. When someone does, everyone sees the ending and gets disconnected, and the island resets for the next round.
 
+<p align="center">
+  <img src=".github/assets/playthrough.gif" alt="A round from one player's side, up to lighting the lamp" height="360">
+  <img src=".github/assets/door.png" alt="The other player opening the lighthouse door" height="360">
+</p>
+
 ## Playing
 
 ```sh
